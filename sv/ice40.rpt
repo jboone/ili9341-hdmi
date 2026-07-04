@@ -1,0 +1,76 @@
+
+icetime topological timing analysis report
+==========================================
+
+Info: max_span_hack is enabled: estimate is conservative.
+
+Report for critical path:
+-------------------------
+
+        lc40_7_4_0 (LogicCell40) [clk] -> lcout: 1.491 ns
+     1.491 ns net_26869 (top_inst.cmd_inst.reg_ep[0])
+        t1726 (LocalMux) I -> O: 1.099 ns
+        inmux_8_4_34043_34071 (InMux) I -> O: 0.662 ns
+        lc40_8_4_0 (LogicCell40) in3 -> lcout: 0.874 ns
+     4.126 ns net_30163 (top_inst.cmd_inst.command_stb_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I2_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_I1)
+        t1859 (LocalMux) I -> O: 1.099 ns
+        inmux_8_4_34059_34069 (InMux) I -> O: 0.662 ns
+        lc40_8_4_0 (LogicCell40) in1 -> carryout: 0.675 ns
+     6.563 ns t252
+        lc40_8_4_1 (LogicCell40) carryin -> carryout: 0.278 ns
+     6.841 ns t253
+        lc40_8_4_2 (LogicCell40) carryin -> carryout: 0.278 ns
+     7.120 ns t254
+        lc40_8_4_3 (LogicCell40) carryin -> carryout: 0.278 ns
+     7.398 ns t255
+        lc40_8_4_4 (LogicCell40) carryin -> carryout: 0.278 ns
+     7.676 ns t256
+        lc40_8_4_5 (LogicCell40) carryin -> carryout: 0.278 ns
+     7.954 ns t257
+        lc40_8_4_6 (LogicCell40) carryin -> carryout: 0.278 ns
+     8.232 ns t258
+        lc40_8_4_7 (LogicCell40) carryin -> carryout: 0.278 ns
+     8.510 ns net_34109 (top_inst.cmd_inst.command_stb_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I2_SB_CARRY_CO_CI_SB_CARRY_CO_CI)
+        t261 (ICE_CARRY_IN_MUX) carryinitin -> carryinitout: 0.556 ns
+        lc40_8_5_0 (LogicCell40) carryin -> carryout: 0.278 ns
+     9.345 ns t262
+        lc40_8_5_1 (LogicCell40) carryin -> carryout: 0.278 ns
+     9.623 ns net_34196 ($nextpnr_ICESTORM_LC_20$I3)
+        inmux_8_5_34196_34206 (InMux) I -> O: 0.662 ns
+        lc40_8_5_2 (LogicCell40) in3 -> lcout: 0.874 ns
+    11.159 ns net_30288 (top_inst.cmd_inst.command_stb_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I2)
+        odrv_8_5_30288_33899 (Odrv4) I -> O: 0.649 ns
+        t1873 (LocalMux) I -> O: 1.099 ns
+        inmux_8_3_33917_33963 (InMux) I -> O: 0.662 ns
+        lc40_8_3_3 (LogicCell40) in0 -> lcout: 1.285 ns
+    14.854 ns net_30043 (top_inst.cmd_inst.command_stb_SB_LUT4_I3_O_SB_LUT4_O_1_I3[2])
+        odrv_8_3_30043_34021 (Odrv4) I -> O: 0.649 ns
+        t1853 (LocalMux) I -> O: 1.099 ns
+        inmux_8_6_34291_34339 (InMux) I -> O: 0.662 ns
+        lc40_8_6_4 (LogicCell40) in1 -> lcout: 1.232 ns
+    18.497 ns net_30413 (top_inst.cmd_inst.command_stb_SB_LUT4_I3_O[3])
+        t1884 (LocalMux) I -> O: 1.099 ns
+        inmux_9_7_38255_38270 (InMux) I -> O: 0.662 ns
+        t376 (CascadeMux) I -> O: 0.000 ns
+        lc40_9_7_0 (LogicCell40) in2 -> lcout: 1.205 ns
+    21.463 ns net_34363 (top_inst.cmd_inst.command_stb_SB_LUT4_I3_1_O_SB_LUT4_I3_O[3])
+        t2055 (LocalMux) I -> O: 1.099 ns
+        inmux_10_7_42066_42130 (InMux) I -> O: 0.662 ns
+    23.225 ns net_42130 (top_inst.cmd_inst.command_stb_SB_LUT4_I3_1_O_SB_LUT4_I3_O[3])
+        lc40_10_7_5 (LogicCell40) in1 [setup]: 1.007 ns
+    24.232 ns net_38199 (top_inst.cmd_inst.command_stb_SB_LUT4_I3_1_O_SB_LUT4_I3_O[0])
+
+Resolvable net names on path:
+     1.491 ns ..  3.252 ns top_inst.cmd_inst.reg_ep[0]
+     4.126 ns ..  5.888 ns top_inst.cmd_inst.command_stb_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I2_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_CI_SB_CARRY_CO_I1
+     8.510 ns ..  9.067 ns top_inst.cmd_inst.command_stb_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I2_SB_CARRY_CO_CI_SB_CARRY_CO_CI
+     9.623 ns .. 10.285 ns $nextpnr_ICESTORM_LC_20$I3
+    11.159 ns .. 13.570 ns top_inst.cmd_inst.command_stb_SB_LUT4_I3_O_SB_LUT4_O_1_I3_SB_LUT4_O_I2
+    14.854 ns .. 17.265 ns top_inst.cmd_inst.command_stb_SB_LUT4_I3_O_SB_LUT4_O_1_I3[2]
+    18.497 ns .. 20.258 ns top_inst.cmd_inst.command_stb_SB_LUT4_I3_O[3]
+    21.463 ns .. 23.225 ns top_inst.cmd_inst.command_stb_SB_LUT4_I3_1_O_SB_LUT4_I3_O[3]
+                  lcout -> top_inst.cmd_inst.command_stb_SB_LUT4_I3_1_O_SB_LUT4_I3_O[0]
+
+Total number of logic levels: 16
+Total path delay: 24.23 ns (41.27 MHz)
+

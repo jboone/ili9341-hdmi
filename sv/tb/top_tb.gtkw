@@ -1,0 +1,256 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Sun May 24 20:25:50 2026
+[*]
+[dumpfile] "/home/jboone/Documents/ShareBrained/Consulting/Payments_Village/repo/jboone/projf-explore/graphics/framebuffers/ili9341/top_tb.lxt"
+[dumpfile_mtime] "Sun May 24 20:24:33 2026"
+[dumpfile_size] 187689
+[savefile] "/home/jboone/Documents/ShareBrained/Consulting/Payments_Village/repo/jboone/projf-explore/graphics/framebuffers/ili9341/top_tb.gtkw"
+[timestart] 165420000
+[size] 3840 2084
+[pos] -27 -24
+*-21.743830 23429242 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] top_tb.
+[treeopen] top_tb.dut.
+[treeopen] top_tb.dut.fb_inst.
+[treeopen] top_tb.dut.fb_inst.fb_addr_inst.
+[sst_width] 297
+[signals_width] 310
+[sst_expanded] 1
+[sst_vpaned_height] 673
+@200
+-LCD Serial Input
+@28
+top_tb.spi_cs_n[0]
+top_tb.spi_clk[0]
+top_tb.d_cx[0]
+top_tb.spi_mosi[0]
+@200
+-
+-LCD Parallel Output
+@22
+top_tb.dut.lcd_inst.sys_out_data[7:0]
+@28
+top_tb.dut.lcd_inst.sys_out_d_cx[0]
+top_tb.dut.lcd_inst.sys_out_stb[0]
+@200
+-
+-Command Parser Input
+@28
+top_tb.dut.cmd_inst.clk[0]
+top_tb.dut.cmd_inst.data_cmd_n[0]
+top_tb.dut.cmd_inst.data_in_stb[0]
+@22
+top_tb.dut.cmd_inst.data_in[7:0]
+@200
+-
+-Command Parser Internal
+@28
+top_tb.dut.cmd_inst.clk[0]
+@22
+top_tb.dut.cmd_inst.reg_sc[15:0]
+top_tb.dut.cmd_inst.reg_ec[15:0]
+top_tb.dut.cmd_inst.reg_sp[15:0]
+top_tb.dut.cmd_inst.reg_ep[15:0]
+top_tb.dut.cmd_inst.reg_c[15:0]
+top_tb.dut.cmd_inst.reg_p[15:0]
+@200
+-
+-Pixel Operation Output
+@28
+top_tb.dut.cmd_inst.clk[0]
+@22
+top_tb.dut.cmd_inst.pixel_column[15:0]
+top_tb.dut.cmd_inst.pixel_page[15:0]
+top_tb.dut.cmd_inst.pixel_r[7:0]
+top_tb.dut.cmd_inst.pixel_g[7:0]
+top_tb.dut.cmd_inst.pixel_b[7:0]
+@28
+top_tb.dut.cmd_inst.pixel_stb[0]
+@200
+-
+-Pixel Op FIFO Input
+@22
+top_tb.dut.pixel_fifo_wr_data[31:0]
+@28
+top_tb.dut.clk_sys[0]
+top_tb.dut.pixel_fifo_wr_we[0]
+@200
+-
+-Pixel Op FIFO Internal
+@22
+top_tb.dut.pixel_fifo_wr_addr[7:0]
+@24
+top_tb.dut.pixel_fifo_count[8:0]
+@28
+top_tb.dut.pixel_fifo_empty[0]
+top_tb.dut.pixel_fifo_full[0]
+@22
+top_tb.dut.pixel_fifo_rd_addr[7:0]
+@200
+-
+-Pixel Op FIFO Output
+@28
+top_tb.dut.clk_sys[0]
+top_tb.dut.pixel_fifo_rd_re[0]
+@22
+top_tb.dut.pixel_fifo_rd_data[31:0]
+@200
+-
+-Frame Buffer Pixel Op Input
+@28
+top_tb.dut.fb_inst.clk_sys[0]
+top_tb.dut.fb_inst.pixel_wr_rdy[0]
+@22
+top_tb.dut.fb_inst.pixel_wr_x[9:0]
+top_tb.dut.fb_inst.pixel_wr_y[9:0]
+top_tb.dut.fb_inst.pixel_wr_r[3:0]
+top_tb.dut.fb_inst.pixel_wr_g[3:0]
+top_tb.dut.fb_inst.pixel_wr_b[3:0]
+@28
+top_tb.dut.fb_inst.pixel_wr_stb[0]
+@200
+-
+-Frame Buffer PixOp Address
+@28
+top_tb.dut.fb_inst.clk_sys[0]
+top_tb.dut.fb_inst.pixel_wr_rdy[0]
+@22
+top_tb.dut.fb_inst.pixel_wr_x[9:0]
+top_tb.dut.fb_inst.pixel_wr_y[9:0]
+@200
+-
+-Frame Buffer PixOp Address Internal
+@22
+top_tb.dut.fb_inst.fb_addr_inst.divu_inst.a[9:0]
+top_tb.dut.fb_inst.fb_addr_inst.divu_inst.b[9:0]
+@28
+top_tb.dut.fb_inst.fb_addr_inst.divu_inst.start[0]
+top_tb.dut.fb_inst.fb_addr_inst.divu_inst.busy[0]
+top_tb.dut.fb_inst.fb_addr_inst.divu_inst.done[0]
+top_tb.dut.fb_inst.fb_addr_inst.divu_inst.valid[0]
+@22
+top_tb.dut.fb_inst.fb_addr_inst.divu_inst.val[9:0]
+top_tb.dut.fb_inst.fb_addr_inst.divu_inst.rem[9:0]
+@200
+-
+-Frame Buffer PixOp Address Out
+@28
+top_tb.dut.fb_inst.clk_sys[0]
+@22
+top_tb.dut.fb_inst.fb_wr_addr[13:0]
+top_tb.dut.fb_inst.fb_wr_subaddr[3:0]
+@28
+top_tb.dut.fb_inst.fb_wr_stb[0]
+top_tb.dut.fb_inst.fb_wr_valid[0]
+@200
+-
+-Frame Buffer PixOp Execute
+@28
+top_tb.dut.fb_inst.clk_sys[0]
+@22
+top_tb.dut.fb_inst.fb_colr_write[63:0]
+top_tb.dut.fb_inst.fb_colr_write_nibble_en[15:0]
+@200
+-
+@28
+top_tb.dut.fb_inst.fb_colr_write_available[0]
+top_tb.dut.fb_inst.fb_write_arm[0]
+top_tb.dut.fb_inst.fb_colr_write_en[0]
+@200
+-
+-Frame Buffer Write Input
+@22
+top_tb.dut.fb_inst.fb_addr[13:0]
+top_tb.dut.fb_inst.fb_colr_write[63:0]
+top_tb.dut.fb_inst.fb_colr_write_nibble_en[15:0]
+@28
+top_tb.dut.fb_inst.fb_colr_write_en[0]
+@200
+-
+-Frame Buffer Read Output
+@22
+top_tb.dut.fb_inst.fb_addr[13:0]
+top_tb.dut.fb_inst.fb_colr_read[63:0]
+@200
+-
+-Frame Buffer Pixel Output
+@22
+top_tb.dut.fb_inst.fb_colr_read_q[63:0]
+@200
+-
+@28
+top_tb.dut.fb_inst.fb_read_en[0]
+(1)top_tb.dut.fb_inst.fb_read_en_q[2:1]
+(0)top_tb.dut.fb_inst.fb_read_en_q[2:1]
+@200
+-
+@22
+top_tb.dut.fb_inst.pix_div[3:0]
+top_tb.dut.fb_inst.pix_div_q1[3:0]
+top_tb.dut.fb_inst.pix_div_q2[3:0]
+@200
+-
+@28
+(2)top_tb.dut.fb_inst.de_q[3:1]
+(1)top_tb.dut.fb_inst.de_q[3:1]
+(0)top_tb.dut.fb_inst.de_q[3:1]
+top_tb.dut.fb_inst.de_o[0]
+@200
+-
+@28
+(2)top_tb.dut.fb_inst.hsync_q[3:1]
+(1)top_tb.dut.fb_inst.hsync_q[3:1]
+(0)top_tb.dut.fb_inst.hsync_q[3:1]
+top_tb.dut.fb_inst.hsync_o[0]
+@200
+-
+@28
+(2)top_tb.dut.fb_inst.vsync_q[3:1]
+(1)top_tb.dut.fb_inst.vsync_q[3:1]
+(0)top_tb.dut.fb_inst.vsync_q[3:1]
+top_tb.dut.fb_inst.vsync_o[0]
+@200
+-
+@22
+top_tb.dut.fb_inst.fb_colr_read_q[63:0]
+top_tb.dut.fb_inst.pix_div_q2[3:0]
+top_tb.dut.fb_inst.fb_color_read_pix[11:0]
+@200
+-
+-
+@22
+top_tb.dut.fb_inst.fb_addr[13:0]
+@28
+top_tb.dut.fb_inst.fb_colr_write_en[0]
+@200
+-
+@22
+top_tb.dut.fb_inst.fb_addr_read[13:0]
+top_tb.dut.fb_inst.fb_addr_write[13:0]
+@28
+top_tb.dut.fb_inst.fb_write_arm[0]
+@22
+top_tb.dut.fb_inst.fb_addr[13:0]
+@200
+-
+@22
+top_tb.dut.fb_inst.fb_colr_read[63:0]
+@28
+(1)top_tb.dut.fb_inst.fb_read_en_q[2:1]
+(0)top_tb.dut.fb_inst.fb_read_en_q[2:1]
+@22
+top_tb.dut.fb_inst.fb_colr_read_q[63:0]
+@200
+-
+@28
+top_tb.dut.fb_inst.hsync_o[0]
+top_tb.dut.fb_inst.vsync_o[0]
+@29
+top_tb.dut.fb_inst.de_o[0]
+@22
+top_tb.dut.fb_inst.r_o[3:0]
+top_tb.dut.fb_inst.g_o[3:0]
+top_tb.dut.fb_inst.b_o[3:0]
+[pattern_trace] 1
+[pattern_trace] 0

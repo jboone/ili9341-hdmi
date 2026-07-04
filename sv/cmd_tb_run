@@ -1,0 +1,9 @@
+#!/bin/bash
+
+iverilog -Wall -Wno-portbind -Wno-timescale -DSIM=1 -DNO_ICE40_DEFAULT_ASSIGNMENTS -g2012 -o out/cmd_tb \
+    tb/cmd_tb.sv \
+    cmd.sv \
+&& \
+vvp out/cmd_tb -lxt2 \
+&& \
+gtkwave --save=tb/cmd_tb.gtkw --saveonexit out/cmd_tb.lxt

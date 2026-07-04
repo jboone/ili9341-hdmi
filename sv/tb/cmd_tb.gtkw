@@ -1,0 +1,61 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Sat Jul  4 20:49:25 2026
+[*]
+[dumpfile] "/home/jboone/Documents/ShareBrained/Consulting/Payments_Village/repo/jboone/ili9341-hdmi/sv/out/cmd_tb.lxt"
+[dumpfile_mtime] "Sat Jul  4 20:49:22 2026"
+[dumpfile_size] 2138
+[savefile] "/home/jboone/Documents/ShareBrained/Consulting/Payments_Village/repo/jboone/ili9341-hdmi/sv/tb/cmd_tb.gtkw"
+[timestart] 0
+[size] 1920 2084
+[pos] -1 -1
+*-18.564911 914894 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] cmd_tb.
+[treeopen] cmd_tb.dut.
+[sst_width] 297
+[signals_width] 174
+[sst_expanded] 1
+[sst_vpaned_height] 678
+@28
+cmd_tb.rst_sys[0]
+cmd_tb.clk_sys[0]
+cmd_tb.dut.command_phase[0]
+@200
+-
+@28
+cmd_tb.data_cmd_n[0]
+cmd_tb.dut.data_in_stb[0]
+@22
+cmd_tb.data_in[7:0]
+@200
+-
+@28
+cmd_tb.dut.command_phase[0]
+cmd_tb.dut.data_phase[0]
+@200
+-
+@28
+cmd_tb.dut.command_stb[0]
+cmd_tb.dut.data_stb[0]
+@200
+-
+@24
+cmd_tb.dut.state[31:0]
+@22
+cmd_tb.dut.command[7:0]
+@200
+-
+-
+@22
+cmd_tb.dut.pixel[15:0]
+@28
+cmd_tb.dut.pixel_stb[0]
+@200
+-
+@22
+cmd_tb.dut.pixel_column[15:0]
+cmd_tb.dut.pixel_page[15:0]
+@28
+cmd_tb.dut.pixel_stb[0]
+[pattern_trace] 1
+[pattern_trace] 0

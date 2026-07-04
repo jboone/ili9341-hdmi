@@ -1,0 +1,15 @@
+#!/bin/bash
+
+iverilog -Wall -Wno-portbind -Wno-timescale -DSIM=1 -DNO_ICE40_DEFAULT_ASSIGNMENTS -g2012 -o out/fb_tb \
+    tb/fb_tb.sv \
+    fb.sv \
+    fb_addr.sv \
+    lib/display/display_480p.sv \
+    lib/clock/ice40/clock_480p.sv \
+    lib/clock/xd.sv \
+    lib/maths/divu_int.sv \
+    ${VIRTUAL_ENV}/share/yosys/ice40/cells_sim.v \
+&& \
+vvp out/fb_tb -lxt2 \
+&& \
+gtkwave --save=tb/fb_tb.gtkw --saveonexit out/fb_tb.lxt

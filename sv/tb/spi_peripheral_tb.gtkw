@@ -1,0 +1,47 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Sat Jul  4 20:55:51 2026
+[*]
+[dumpfile] "/home/jboone/Documents/ShareBrained/Consulting/Payments_Village/repo/jboone/ili9341-hdmi/sv/out/spi_peripheral_tb.lxt"
+[dumpfile_mtime] "Sat Jul  4 20:55:47 2026"
+[dumpfile_size] 57913
+[savefile] "/home/jboone/Documents/ShareBrained/Consulting/Payments_Village/repo/jboone/ili9341-hdmi/sv/tb/spi_peripheral_tb.gtkw"
+[timestart] 32587000
+[size] 1920 2084
+[pos] -1 -1
+*-19.074484 34487526 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] spi_peripheral_tb.
+[sst_width] 297
+[signals_width] 222
+[sst_expanded] 1
+[sst_vpaned_height] 675
+@28
+spi_peripheral_tb.dut.sys_rst[0]
+@200
+-
+@28
+spi_peripheral_tb.dut.spi_cs_n[0]
+spi_peripheral_tb.dut.spi_clk[0]
+spi_peripheral_tb.spi_mosi[0]
+spi_peripheral_tb.d_cx[0]
+@200
+-
+-SPI Domain
+@28
+spi_peripheral_tb.dut.spi_cs_n_assert[0]
+spi_peripheral_tb.dut.spi_cs_n_deassert[0]
+spi_peripheral_tb.dut.spi_clk_rose[0]
+spi_peripheral_tb.dut.spi_clk_fell[0]
+@22
+spi_peripheral_tb.dut.spi_shift[7:0]
+spi_peripheral_tb.dut.bit_hot[7:0]
+@200
+-
+@29
+spi_peripheral_tb.dut.sys_out_stb[0]
+@22
+spi_peripheral_tb.dut.sys_out_data[7:0]
+@28
+spi_peripheral_tb.dut.sys_out_d_cx[0]
+[pattern_trace] 1
+[pattern_trace] 0

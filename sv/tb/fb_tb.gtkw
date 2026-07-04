@@ -1,0 +1,128 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Fri May 15 18:50:13 2026
+[*]
+[dumpfile] "/home/jboone/Documents/ShareBrained/Consulting/Payments_Village/repo/jboone/projf-explore/graphics/framebuffers/ili9341/fb_tb.lxt"
+[dumpfile_mtime] "Fri May 15 18:50:04 2026"
+[dumpfile_size] 5060775
+[savefile] "/home/jboone/Documents/ShareBrained/Consulting/Payments_Village/repo/jboone/projf-explore/graphics/framebuffers/ili9341/fb_tb.gtkw"
+[timestart] 1437453000
+[size] 1920 2084
+[pos] -1 -1
+*-19.308681 1438849816 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] fb_tb.
+[treeopen] fb_tb.dut.
+[sst_width] 297
+[signals_width] 238
+[sst_expanded] 1
+[sst_vpaned_height] 348
+@28
+fb_tb.dut.hsync_o[0]
+fb_tb.dut.vsync_o[0]
+fb_tb.dut.de_o[0]
+@22
+fb_tb.dut.r_o[3:0]
+fb_tb.dut.g_o[3:0]
+fb_tb.dut.b_o[3:0]
+@28
+fb_tb.dut.clk_pix[0]
+fb_tb.dut.clk_sys[0]
+fb_tb.dut.hsync[0]
+fb_tb.dut.hsync_q[3:1]
+@22
+fb_tb.dut.paint_b[3:0]
+fb_tb.dut.paint_g[3:0]
+fb_tb.dut.pix_div[3:0]
+@28
+fb_tb.dut.x_div[1:0]
+fb_tb.dut.x_div_wrap[0]
+fb_tb.dut.y_div[1:0]
+fb_tb.dut.y_div_wrap[0]
+fb_tb.dut.vsync_o[0]
+@800028
+fb_tb.dut.de_q[3:1]
+@28
+(0)fb_tb.dut.de_q[3:1]
+(1)fb_tb.dut.de_q[3:1]
+(2)fb_tb.dut.de_q[3:1]
+@1001200
+-group_end
+@200
+-
+@28
+fb_tb.dut.clk_pix[0]
+fb_tb.dut.rst_pix[0]
+fb_tb.dut.hsync[0]
+fb_tb.dut.vsync[0]
+fb_tb.dut.de[0]
+fb_tb.dut.frame[0]
+fb_tb.dut.line[0]
+@200
+-
+@29
+fb_tb.dut.pixel_wr_rdy[0]
+@28
+fb_tb.dut.pixel_wr_en[0]
+@24
+fb_tb.dut.pixel_wr_x[9:0]
+fb_tb.dut.pixel_wr_y[9:0]
+@22
+fb_tb.dut.pixel_wr_r[3:0]
+fb_tb.dut.pixel_wr_g[3:0]
+fb_tb.dut.pixel_wr_b[3:0]
+@200
+-
+@24
+fb_tb.dut.fb_wr_addr[13:0]
+@22
+fb_tb.dut.fb_wr_subaddr[3:0]
+@200
+-
+@28
+fb_tb.dut.pixel_wr_divu_dbz[0]
+fb_tb.dut.pixel_wr_divu_valid[0]
+fb_tb.dut.pixel_wr_divu_done[0]
+@22
+fb_tb.dut.pixel_wr_divu_val[9:0]
+fb_tb.dut.pixel_wr_divu_rem[9:0]
+@200
+-
+@28
+fb_tb.dut.divu_inst.clk[0]
+fb_tb.dut.divu_inst.rst[0]
+fb_tb.dut.divu_inst.start[0]
+@200
+-
+@28
+fb_tb.pixel_wr_rdy[0]
+fb_tb.pixel_wr_en[0]
+@200
+-
+@28
+fb_tb.f_in_pixel_wr_en[0]
+@200
+-
+@28
+fb_tb.dut.pixel_wr_divu_busy[0]
+fb_tb.dut.fb_write_arm[0]
+fb_tb.dut.pixel_wr_rdy[0]
+@200
+-
+@28
+fb_tb.dut.pixel_wr_divu_done[0]
+fb_tb.dut.fb_colr_write_available[0]
+fb_tb.dut.fb_write_arm[0]
+fb_tb.dut.fb_colr_write_en[0]
+@200
+-
+@28
+fb_tb.dut.pixel_wr_rdy[0]
+fb_tb.dut.fb_colr_write_en[0]
+@22
+fb_tb.dut.fb_colr_write[63:0]
+fb_tb.dut.fb_wr_addr[13:0]
+fb_tb.dut.fb_wr_subaddr[3:0]
+@28
+fb_tb.dut.fb_colr_write_en[0]
+[pattern_trace] 1
+[pattern_trace] 0

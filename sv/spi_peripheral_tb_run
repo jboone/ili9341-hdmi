@@ -1,0 +1,9 @@
+#!/bin/bash
+
+iverilog -Wall -Wno-portbind -Wno-timescale -DSIM=1 -DNO_ICE40_DEFAULT_ASSIGNMENTS -g2012 -o out/spi_peripheral_tb \
+    tb/spi_peripheral_tb.sv \
+    spi_peripheral.sv \
+&& \
+vvp out/spi_peripheral_tb -lxt2 \
+&& \
+gtkwave --save=tb/spi_peripheral_tb.gtkw --saveonexit out/spi_peripheral_tb.lxt

@@ -1,0 +1,27 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Sat Jul  4 20:54:25 2026
+[*]
+[dumpfile] "/home/jboone/Documents/ShareBrained/Consulting/Payments_Village/repo/jboone/ili9341-hdmi/sv/out/spi_cmd_tb.lxt"
+[dumpfile_mtime] "Sat Jul  4 20:54:22 2026"
+[dumpfile_size] 69558
+[savefile] "/home/jboone/Documents/ShareBrained/Consulting/Payments_Village/repo/jboone/ili9341-hdmi/sv/tb/spi_cmd_tb.gtkw"
+[timestart] 16177000
+[size] 1920 2084
+[pos] -1 -1
+*-19.833294 5926922 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] spi_cmd_tb.
+[sst_width] 297
+[signals_width] 222
+[sst_expanded] 1
+[sst_vpaned_height] 675
+@28
+spi_cmd_tb.dut_spi.sys_rst[0]
+spi_cmd_tb.dut_spi.spi_clk[0]
+spi_cmd_tb.dut_spi.spi_cs_n[0]
+spi_cmd_tb.dut_spi.spi_d_cx[0]
+spi_cmd_tb.dut_spi.spi_mosi[0]
+@200
+-
+[pattern_trace] 1
+[pattern_trace] 0
